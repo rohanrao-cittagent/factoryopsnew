@@ -1,0 +1,6 @@
+from(bucket:"telemetry")
+  |> range(start: -1d)
+  |> filter(fn: (r) => r.device_id == "D6")
+  |> keep(columns: ["_field"])
+  |> group()
+  |> distinct(column: "_field")

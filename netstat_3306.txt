@@ -1,0 +1,4 @@
+  TCP    0.0.0.0:3306           0.0.0.0:0              LISTENING       6608
+  TCP    0.0.0.0:33060          0.0.0.0:0              LISTENING       6608
+  TCP    [::]:3306              [::]:0                 LISTENING       6608
+  TCP    [::]:33060             [::]:0                 LISTENING       6608

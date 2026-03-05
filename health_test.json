@@ -1,0 +1,8 @@
+{
+    "values": {
+        "temperature": 50.1,
+        "pressure": 120.5,
+        "vibration": 2.5
+    },
+    "machine_state": "RUNNING"
+}

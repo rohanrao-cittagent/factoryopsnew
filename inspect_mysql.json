@@ -1,0 +1,316 @@
+[
+    {
+        "Id": "1fdf507ffd96f2a74f9504f429f8e02dc956b9bed8c2aa72fdee94f23e142ef2",
+        "Created": "2026-03-04T15:39:45.385409501Z",
+        "Path": "docker-entrypoint.sh",
+        "Args": [
+            "mysqld"
+        ],
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 137,
+            "Error": "",
+            "StartedAt": "2026-03-05T05:08:32.686633056Z",
+            "FinishedAt": "2026-03-05T05:08:43.877923357Z",
+            "Health": {
+                "Status": "unhealthy",
+                "FailingStreak": 1,
+                "Log": [
+                    {
+                        "Start": "2026-03-04T17:22:08.035813724Z",
+                        "End": "2026-03-04T17:22:08.196872321Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-04T17:22:18.198613137Z",
+                        "End": "2026-03-04T17:22:18.3110249Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-04T17:22:28.311894555Z",
+                        "End": "2026-03-04T17:22:28.416592437Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-04T17:22:38.407921638Z",
+                        "End": "2026-03-04T17:22:38.509455873Z",
+                        "ExitCode": 0,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive\n"
+                    },
+                    {
+                        "Start": "2026-03-05T05:08:42.965460555Z",
+                        "End": "2026-03-05T05:08:43.06278642Z",
+                        "ExitCode": 1,
+                        "Output": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\n\u0007mysqladmin: connect to server at 'localhost' failed\nerror: 'Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)'\nCheck that mysqld is running and that the socket: '/var/run/mysqld/mysqld.sock' exists!\n"
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:a3dff78d876222746a0bacc36dd7e4bf9e673c85fb7ee0d12ed25bd32c43c19b",
+        "ResolvConfPath": "/var/lib/docker/containers/1fdf507ffd96f2a74f9504f429f8e02dc956b9bed8c2aa72fdee94f23e142ef2/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/1fdf507ffd96f2a74f9504f429f8e02dc956b9bed8c2aa72fdee94f23e142ef2/hostname",
+        "HostsPath": "/var/lib/docker/containers/1fdf507ffd96f2a74f9504f429f8e02dc956b9bed8c2aa72fdee94f23e142ef2/hosts",
+        "LogPath": "/var/lib/docker/containers/1fdf507ffd96f2a74f9504f429f8e02dc956b9bed8c2aa72fdee94f23e142ef2/1fdf507ffd96f2a74f9504f429f8e02dc956b9bed8c2aa72fdee94f23e142ef2-json.log",
+        "Name": "/energy_mysql",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "factoryops-testing-main_mysql_data:/var/lib/mysql:rw",
+                "/run/desktop/mnt/host/c/Users/rohan/OneDrive/Desktop/FactoryOPS-Testing-main/init-scripts/mysql:/docker-entrypoint-initdb.d:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "factoryops-testing-main_energy-net",
+            "PortBindings": {
+                "3306/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "3306"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/c/Users/rohan/OneDrive/Desktop/FactoryOPS-Testing-main/init-scripts/mysql",
+                "Destination": "/docker-entrypoint-initdb.d",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "volume",
+                "Name": "factoryops-testing-main_mysql_data",
+                "Source": "/var/lib/docker/volumes/factoryops-testing-main_mysql_data/_data",
+                "Destination": "/var/lib/mysql",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "1fdf507ffd96",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "3306/tcp": {},
+                "33060/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "MYSQL_ROOT_PASSWORD=rootpassword",
+                "MYSQL_USER=energy",
+                "MYSQL_PASSWORD=energy",
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GOSU_VERSION=1.19",
+                "MYSQL_MAJOR=8.0",
+                "MYSQL_VERSION=8.0.45-1.el9",
+                "MYSQL_SHELL_VERSION=8.0.45-1.el9"
+            ],
+            "Cmd": [
+                "mysqld"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "mysqladmin",
+                    "ping",
+                    "-h",
+                    "localhost",
+                    "-u",
+                    "energy",
+                    "-penergy"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 5000000000,
+                "Retries": 5
+            },
+            "Image": "mysql:8.0",
+            "Volumes": {
+                "/var/lib/mysql": {}
+            },
+            "WorkingDir": "/",
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "1a7174e08eab9787bbf76e403342b503c451b56f30bdd09783439ba437e2998f",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:a3dff78d876222746a0bacc36dd7e4bf9e673c85fb7ee0d12ed25bd32c43c19b",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "factoryops-testing-main",
+                "com.docker.compose.project.config_files": "C:\\Users\\rohan\\OneDrive\\Desktop\\FactoryOPS-Testing-main\\docker-compose.yml",
+                "com.docker.compose.project.working_dir": "C:\\Users\\rohan\\OneDrive\\Desktop\\FactoryOPS-Testing-main",
+                "com.docker.compose.service": "mysql",
+                "com.docker.compose.version": "5.0.2"
+            },
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "Networks": {
+                "factoryops-testing-main_energy-net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "energy_mysql",
+                        "mysql"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "ac956c5672bdccd347ac38db90846864cc77faad263a8a8944efa742bac901c3",
+                    "EndpointID": "",
+                    "Gateway": "",
+                    "IPAddress": "",
+                    "MacAddress": "",
+                    "IPPrefixLen": 0,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "energy_mysql",
+                        "mysql",
+                        "1fdf507ffd96"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:b78f5d6aafa5dc34a3059dca6ee713d7f083f07a198a8f68fc01a14d678bc201",
+            "size": 3045,
+            "annotations": {
+                "com.docker.official-images.bashbrew.arch": "amd64",
+                "org.opencontainers.image.base.digest": "sha256:b1f64565617cce349a2eb82145083756f39b72fc683ac6f15ccbf2f7abbae25a",
+                "org.opencontainers.image.base.name": "oraclelinux:9-slim",
+                "org.opencontainers.image.created": "2026-02-19T19:37:38Z",
+                "org.opencontainers.image.revision": "7a8f81aad11e871baf1dbc755dbff1652e13cba5",
+                "org.opencontainers.image.source": "https://github.com/docker-library/mysql.git#7a8f81aad11e871baf1dbc755dbff1652e13cba5:8.0",
+                "org.opencontainers.image.url": "https://hub.docker.com/_/mysql",
+                "org.opencontainers.image.version": "8.0.45"
+            },
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

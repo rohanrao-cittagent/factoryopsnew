@@ -1,0 +1,15 @@
+{
+    "rule_name": "VAL-001 High Temp",
+    "description": "Alert for testing",
+    "scope": "selected_devices",
+    "property": "temperature",
+    "condition": ">",
+    "threshold": 60,
+    "notification_channels": [
+        "email"
+    ],
+    "cooldown_minutes": 15,
+    "device_ids": [
+        "VAL-001"
+    ]
+}
